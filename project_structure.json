@@ -33,6 +33,12 @@
                 "description": "Connector and power muxing board",
                 "url": "https://github.com/m0wut/p0004-pcb-002_io-board",
                 "github_pages_url": "https://m0wut.github.io/p0004-pcb-002_io-board"
+            },
+            "P0004-PCB-003": {
+                "name": "CI Rig Board",
+                "description": "Hardware to provide CI test functionality to AI agents",
+                "url": "https://github.com/m0wut/p0004-pcb-003_ci-rig-board",
+                "github_pages_url": "https://m0wut.github.io/p0004-pcb-003_ci-rig-board"
             }
         },
         "sw": {
